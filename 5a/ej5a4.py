@@ -94,18 +94,32 @@ Exemple:
         True True True
 """
 
-# Write class DatabaseConnector here
 
-# Write class SQLDatabase here
+class DatabaseConnector:
+    def __init__(self):
+        self.database = None
+
+    def connect(self, database):
+        self.database = database
+        database.connected = True
 
 
-# Write class PostgresDatabase here
+class SQLDatabase:
+    def __init__(self):
+        self.connected = False
 
 
-# Write class RedshiftDatabase here
+class PostgresDatabase:
+    def __init__(self):
+        self.connected = False
 
 
-# Por la propia naturaleza del ejercicios no se puede probar imprimiendo por pantalla, 
+class RedshiftDatabase:
+    def __init__(self):
+        self.connected = False
+
+
+# Por la propia naturaleza del ejercicios no se puede probar imprimiendo por pantalla,
 # revisa los tests para revisar la corrección de tu propuesta de solución
-# Per la pròpia naturalesa de l'exercicis no es pot provar imprimint per pantalla, 
+# Per la pròpia naturalesa de l'exercicis no es pot provar imprimint per pantalla,
 # revisa els tests per a revisar la correcció de la teva proposta de solució

@@ -56,11 +56,19 @@ Exemple:
          Name: Juan, Age: 20, Average: 8.75
 """
 
-# Corret and overwrite class Student here 
+
 class Student:
-    def __init__(self):
-        pass
-       
+    def __init__(self, name, age, average):
+        self.name = name
+        self.age = age
+        self.average = average
+
+    def describe(self):
+        return f"Name: {self.name}, Age: {self.age}, Average: {self.average}"
+
+    def grade(self, new_grade):
+        self.average = (self.average + new_grade) / 2
+
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
 # Si vols provar el teu codi, descomenta les línies següents i executa l'script
